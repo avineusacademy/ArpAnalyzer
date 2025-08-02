@@ -1,0 +1,4 @@
+IP address       MAC address         Flags       Interface
+192.168.1.10     00:50:56:bf:2b:90   none        ge-0/0/1.0
+192.168.1.11     00:50:56:bf:3a:70   none        ge-0/0/2.0
+192.168.1.12     00:50:56:bf:1c:60   none        ge-0/0/3.0
